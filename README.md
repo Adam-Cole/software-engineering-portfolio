@@ -177,15 +177,32 @@ actual campaign revenue.
 
 ---
 
-## Data Warehouse and ETL Pipeline
+## Data Warehouse, ETL & Predictive Analytics
 
-**Python · SQL · MariaDB · Data Engineering**
+**Academic Team Project | Advanced Databases | Mount Royal University**
 
-An academic data engineering project involving data
-extraction, transformation, validation, and loading into
-a structured relational database environment.
+A relational data engineering and predictive analytics project
+involving the integration, validation and analysis of over
+209,000 student performance records.
 
-Detailed technical documentation is currently being prepared.
+The project demonstrates relational database design, SQL-based
+ETL, automated data quality validation, exception reporting,
+exploratory data analysis and predictive modelling using
+linear regression.
+
+**Technologies:** Python, SQL, MariaDB, pandas, NumPy,
+SQLAlchemy, scikit-learn, Matplotlib, Seaborn
+
+**Key Skills:**
+
+- Relational database design
+- ETL pipeline development
+- Data integrity and validation
+- Exception reporting
+- Exploratory data analysis
+- Predictive modelling
+
+[View Technical Showcase](./data-warehouse-etl/README.md)
 
 ---
 

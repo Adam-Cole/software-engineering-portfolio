@@ -1,0 +1,17 @@
+# Protect local data, database credentials and generated row-level outputs.
+.env
+.env.*
+!.env.example
+data/
+Data/
+*.csv
+*.xlsx
+*.ipynb_checkpoints/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+# Original sources containing credentials or identifying outputs (showcase only).
+Query.sql
+explore_data_mining_and_analytics.ipynb
+COMP 4522 Assignment 2 Report.pdf
+Database Assignment 2 Report.docx
