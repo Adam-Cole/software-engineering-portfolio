@@ -58,7 +58,7 @@ public graphical alpha is now available.
 
 [![Download Graphical Alpha](https://img.shields.io/badge/Download-Graphical_Alpha-2EA44F?style=for-the-badge&logo=github)](https://github.com/Adam-Cole/software-engineering-portfolio/releases/tag/star-frontier-v0.5.0-alpha)
 
-![Star Frontier graphical expedition dashboard](independent-projects/star-frontier/screenshots/graphical/expedition.jpg)
+![Star Frontier graphical expedition dashboard](independent-projects/star-frontier/screenshots/graphical/expedition.JPG)
 
 *Graphical expedition dashboard — spacecraft status, travel controls, resource endurance and navigation.*
 
