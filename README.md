@@ -27,7 +27,7 @@ systems.
 
 | Project | Primary Focus | Status |
 |---|---|---|
-| Star Frontier | Software Engineering & Systems Development | Active Development |
+| Star Frontier | Software Engineering & Systems Development | Graphical Alpha Released |
 | Angie Woon Hope Society | Full-Stack Web Development & Payment Integration | Ongoing |
 | Customer Contact Optimization | Machine Learning & Predictive Analytics | Completed |
 | Data Warehouse and ETL Pipeline | Data Engineering & Databases | Documentation in Progress |
@@ -42,41 +42,55 @@ systems.
 
 ### An Interstellar Survival and Exploration Game
 
-**C++17 · JSON · Software Architecture · Systems Development**
+**C++17 · SFML 3 · JSON · Software Architecture · Real-Time Simulation**
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-orange)
-![Release](https://img.shields.io/badge/Release-v0.3.0--alpha-green)
+![Release](https://img.shields.io/badge/Release-v0.5.0--alpha-green)
+![Platform](https://img.shields.io/badge/Platform-Windows_x64-blue)
 
-An original science-fiction survival and exploration game
-inspired by the strategic resource management and emergent
-storytelling of classic expedition games.
+An original science-fiction survival and exploration game by Puzzle Box Games.
+Lead an expedition across 1,000 light-years of space, balancing limited resources,
+uncertain encounters, dynamic trading and dangerous navigation challenges.
 
-Star Frontier is an ongoing independent software engineering
-project featuring multiple interacting gameplay systems,
-procedural encounters, automated navigation, dynamic trading,
-and persistent application state.
+The project progressed from a playable console simulation to an integrated
+2D graphical game while retaining its shared C++ gameplay logic. The first
+public graphical alpha is now available.
+
+[![Download Graphical Alpha](https://img.shields.io/badge/Download-Graphical_Alpha-2EA44F?style=for-the-badge&logo=github)](https://github.com/Adam-Cole/software-engineering-portfolio/releases/tag/star-frontier-v0.5.0-alpha)
+
+![Star Frontier graphical expedition dashboard](independent-projects/star-frontier/screenshots/graphical/expedition.png)
+
+*Graphical expedition dashboard — spacecraft status, travel controls, resource endurance and navigation.*
+
+### Graphical Release — v0.5.0-alpha
+
+- Three playable spacecraft with distinct propulsion, handling, cargo and weapon characteristics.
+- Interactive trading, resource recovery, emergency rescue and hull maintenance.
+- Real-time Helios and asteroid navigation, asteroid gunner mode and a dedicated flight simulator.
+- Named saves, Expedition History and Captain's Log.
+- Persistent wrecks, finite salvage and final transmissions from previous failed expeditions.
+- Animated studio introduction, cinematic New Eden arrival and contextual music and sound effects.
+
+[View more gameplay screenshots](independent-projects/star-frontier/README.md#gameplay-screenshots)
 
 ### Technical Highlights
 
-- Modular object-oriented architecture.
-- Data-driven procedural encounter generation.
-- Resource management and operational constraints.
-- Weighted randomization and decision-making systems.
-- Dynamic trading economy.
-- Persistent application state and serialization.
-- Defensive programming and input validation.
-- Iterative testing and defect investigation.
-- Technical documentation and release engineering.
+- Modular, object-oriented C++ architecture with shared simulation logic and an SFML presentation layer.
+- Data-driven JSON encounter generation, weighted outcomes and dynamic markets.
+- Fixed-step interactive flight simulation and class-specific gameplay profiles.
+- Persistent state across saved expeditions and subsequent playthroughs.
+- Transaction validation, cargo capacity constraints and failure-aware persistence.
+- Iterative playtesting, targeted regression tests and release packaging for Windows.
 
 ### Project Resources
 
 - [Project Overview](independent-projects/star-frontier/README.md)
+- [Engineering Case Study (PDF)](independent-projects/star-frontier/docs/Star_Frontier_Engineering_Case_Study.pdf)
 - [Software Architecture](independent-projects/star-frontier/docs/ARCHITECTURE.md)
 - [Testing and Validation](independent-projects/star-frontier/docs/TESTING.md)
 - [Development Roadmap](independent-projects/star-frontier/docs/ROADMAP.md)
 - [Development Log](independent-projects/star-frontier/DEVLOG.md)
-
-[![Download Playable Demo](https://img.shields.io/badge/Download-Playable_Demo-2EA44F?style=for-the-badge&logo=github)](https://github.com/Adam-Cole/software-engineering-portfolio/releases/tag/star-frontier-v0.3.0-alpha)
+- [Latest Graphical Release](https://github.com/Adam-Cole/software-engineering-portfolio/releases/tag/star-frontier-v0.5.0-alpha)
 
 The underlying source code is maintained privately to protect
 the project's intellectual property. Technical walkthroughs
